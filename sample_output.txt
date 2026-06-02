@@ -1,0 +1,28 @@
+========== Expense Tracker ==========
+1. Add Expense
+2. View All Expenses
+3. Search by Category
+4. View Total Spending
+5. View Category Summary
+6. Delete Expense
+7. Exit
+Choose an option: 2
+
+ID   Date         Category        Description              Amount
+---------------------------------------------------------------
+1    2026-06-01   Food            Breakfast                Rs. 80.00
+2    2026-06-01   Travel          Bus ticket               Rs. 30.00
+3    2026-06-02   Education       Notebook                 Rs. 50.00
+4    2026-06-02   Food            Lunch                    Rs. 120.00
+
+Choose an option: 5
+
+Category Summary
+Food            Rs. 200.00
+Travel          Rs. 30.00
+Education       Rs. 50.00
+
+Choose an option: 4
+
+Total Spending: Rs. 280.00
+
